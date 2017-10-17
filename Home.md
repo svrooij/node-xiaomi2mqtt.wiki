@@ -4,4 +4,4 @@ This wiki should help you to use [xiaomi2mqtt](https://github.com/svrooij/node-x
 
 How to enable the network mode on your device?
 
-- [Enable network mode on iOS](Network-mode-iOS.md)
+- [Enable network mode on iOS](Network-mode-iOS)
